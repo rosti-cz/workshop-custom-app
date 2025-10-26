@@ -1,0 +1,8 @@
+cache/
+.history/
+venv/
+.rosti.state
+cache*.json
+Rostifile
+__pycache__/
+.vscode/*.log
